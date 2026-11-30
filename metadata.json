@@ -1,0 +1,6 @@
+{
+  "name": "Nexply",
+  "description": "Modern dark music streaming and offline audio player with multi-source discovery, playlists, dual Apple/Android player styles, and local file playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

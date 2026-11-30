@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nexply</string>
+    <string name="rights_notice">Only play and download music you have the rights to.</string>
+    <string name="preview_download_disabled">30-second iTunes previews are stream-only and cannot be downloaded offline. Try Jamendo, Audius, or Local tracks.</string>
+</resources>
